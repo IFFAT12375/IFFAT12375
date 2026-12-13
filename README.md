@@ -64,12 +64,12 @@ I focus on **secure authentication**, **role-based access control (RBAC)**, **RE
 ### 🏠 PropertyHub · Real Estate Marketplace
 [![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=flat-square&logo=vercel&logoColor=white)](https://propertyhub-blush.vercel.app/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/IFFAT12375/propertyhub)
 
-*MongoDB · Express · React · Node.js · Redux Toolkit · RTK Query · Zod · Nodemailer · Vercel*
+*MongoDB · Express · React · Node.js · Redux Toolkit · RTK Query · Zod · Nodemailer · Leaflet · OpenStreetMap · Groq AI . Vercel*
 
-- **Built** a Lahore-focused marketplace with **property search, filters, favorites, and inquiries** for sale and rent listings.
-- **Implemented** a **seller approval and admin review workflow** using **role-based access control**, so only reviewed listings go public.
-- **Secured** APIs with **token-based authentication, password hashing, Zod validation, and rate limiting**, plus **email-verified inquiries**.
-- **Deployed** client and API as separate **Vercel** projects with **automated backend tests** and **health check endpoints**.
+- **Built** a Lahore-focused marketplace with **map search, filters, favorites, and inquiries**, showing schools, hospitals, markets, and transport **within 2 km** of each listing.
+- **Integrated** an **AI property assistant** that answers in **English or Urdu**, by text or voice, and suggests only real listings from the database.
+- **Implemented** **0–100 personalised match scores**, **price-drop and new-listing alerts**, and a **seller approval and admin review workflow** using **role-based access control**.
+- **Secured** APIs with **JWT and rotating HttpOnly refresh cookies, email verification, Zod validation, and rate limiting**, covered by **100 automated backend tests**.
 
 ### 📈 Enterprise Sales CRM · Full-Stack CRM
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/IFFAT12375/enterprise-crm-frontend)
