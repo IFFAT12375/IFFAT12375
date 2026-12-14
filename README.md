@@ -40,25 +40,6 @@ I focus on **secure authentication**, **role-based access control (RBAC)**, **RE
 
 ---
 
-## 💼 Work Experience
-
-### MERN Stack Developer · Tekkdev (Subsidiary of GCS Group)
-📍 Lahore, Pakistan · **Nov 2025 – Present**
-
-- **Built and maintained 2 production CRM systems** (OMC CRM and Sales CRM) using **React, Node.js, Express, and MongoDB**, resulting in **role-based workflows** for leads, transactions, customers, contacts, and opportunities.
-- **Developed RESTful APIs** using **Express, Joi validation, and centralized error handling**, resulting in consistent, validated data flow between the frontend and **MongoDB**.
-- **Implemented RBAC and audit logging** using **JWT and Express middleware**, resulting in **permission-restricted modules** and a traceable record of user actions.
-- **Created modular UI components** using **React and Tailwind CSS**, resulting in **reduced development effort** and a consistent interface across modules.
-
-### MERN Stack Intern · Systems Limited
-📍 Lahore, Pakistan · **Apr 2024 – Aug 2024**
-
-- **Built a full-featured POS system** (orders, billing, customer management) using **React, Node.js, and MongoDB**, resulting in an end-to-end working sales workflow.
-- **Implemented JWT authentication and Redux** for secure sessions and state management.
-- **Developed reusable Material UI components and REST APIs**, and optimized backend performance for better stability.
-
----
-
 ## 📂 Featured Projects
 
 ### 🏠 PropertyHub · Real Estate Marketplace
@@ -112,15 +93,6 @@ I focus on **secure authentication**, **role-based access control (RBAC)**, **RE
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=IFFAT12375&theme=radical&hide_border=true" alt="GitHub streak" />
 </p>
-
----
-
-## 🎓 Education & Certifications
-
-- **Post Graduate Diploma in Computer Science:** Systems Ltd. IT Mustakbil Training Program (Batch-3), BNU Lahore · *Sep 2024 – Mar 2025*
-- **MBA:** University of Central Punjab, Lahore · *Mar 2022 – Feb 2024*
-- **BS Software Engineering:** COMSATS University Islamabad · *Oct 2017 – Aug 2021* (FYP: SEO-based Flutter app with authentication and real-time tracking)
-- **The Complete MERN-Stack Web Development Bootcamp:** Udemy · *Apr 2025*
 
 ---
 
