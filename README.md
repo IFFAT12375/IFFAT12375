@@ -4,12 +4,12 @@
 </picture>
 
 <p align="center">
-  <a href="https://iffatsattar-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-5C4033?style=for-the-badge&logo=vercel&logoColor=E6C594" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/iffat-sattar/"><img src="https://img.shields.io/badge/LinkedIn-5C4033?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDggNTEyIj48cGF0aCBmaWxsPSIjRTZDNTk0IiBkPSJNMTAwLjI4IDQ0OEg3LjRWMTQ4LjloOTIuODh6TTUzLjc5IDEwOC4xQzI0LjA5IDEwOC4xIDAgODMuNSAwIDUzLjhhNTMuNzkgNTMuNzkgMCAwIDEgMTA3LjU4IDBjMCAyOS43LTI0LjEgNTQuMy01My43OSA1NC4zek00NDcuOSA0NDhoLTkyLjY4VjMwMi40YzAtMzQuNy0uNy03OS4yLTQ4LjI5LTc5LjItNDguMjkgMC01NS42OSAzNy43LTU1LjY5IDc2LjdWNDQ4aC05Mi43OFYxNDguOWg4OS4wOHY0MC44aDEuM2MxMi40LTIzLjUgNDIuNjktNDguMyA4Ny44OC00OC4zIDk0IDAgMTExLjI4IDYxLjkgMTExLjI4IDE0Mi4zVjQ0OHoiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
-  <a href="https://github.com/IFFAT12375"><img src="https://img.shields.io/badge/GitHub-5C4033?style=for-the-badge&logo=github&logoColor=E6C594" alt="GitHub"></a>
-  <a href="https://medium.com/@iffatsattar6"><img src="https://img.shields.io/badge/Medium-5C4033?style=for-the-badge&logo=medium&logoColor=E6C594" alt="Medium"></a>
-  <a href="https://www.fiverr.com/users/iffat_sattar"><img src="https://img.shields.io/badge/Fiverr-5C4033?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRleHQgeD0iMTIiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iODAwIiBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZmlsbD0iI0U2QzU5NCI%2BZmk8L3RleHQ%2BPC9zdmc%2B" alt="Fiverr"></a>
-  <a href="mailto:iffatsattar6@gmail.com"><img src="https://img.shields.io/badge/Email-5C4033?style=for-the-badge&logo=gmail&logoColor=E6C594" alt="Email"></a>
+  <a href="https://iffatsattar-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-E6C594?style=for-the-badge&logo=vercel&logoColor=2B231D"><img src="https://img.shields.io/badge/Portfolio-5C4033?style=for-the-badge&logo=vercel&logoColor=E6C594" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/iffat-sattar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-E6C594?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDggNTEyIj48cGF0aCBmaWxsPSIjMkIyMzFEIiBkPSJNMTAwLjI4IDQ0OEg3LjRWMTQ4LjloOTIuODh6TTUzLjc5IDEwOC4xQzI0LjA5IDEwOC4xIDAgODMuNSAwIDUzLjhhNTMuNzkgNTMuNzkgMCAwIDEgMTA3LjU4IDBjMCAyOS43LTI0LjEgNTQuMy01My43OSA1NC4zek00NDcuOSA0NDhoLTkyLjY4VjMwMi40YzAtMzQuNy0uNy03OS4yLTQ4LjI5LTc5LjItNDguMjkgMC01NS42OSAzNy43LTU1LjY5IDc2LjdWNDQ4aC05Mi43OFYxNDguOWg4OS4wOHY0MC44aDEuM2MxMi40LTIzLjUgNDIuNjktNDguMyA4Ny44OC00OC4zIDk0IDAgMTExLjI4IDYxLjkgMTExLjI4IDE0Mi4zVjQ0OHoiLz48L3N2Zz4%3D"><img src="https://img.shields.io/badge/LinkedIn-5C4033?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDggNTEyIj48cGF0aCBmaWxsPSIjRTZDNTk0IiBkPSJNMTAwLjI4IDQ0OEg3LjRWMTQ4LjloOTIuODh6TTUzLjc5IDEwOC4xQzI0LjA5IDEwOC4xIDAgODMuNSAwIDUzLjhhNTMuNzkgNTMuNzkgMCAwIDEgMTA3LjU4IDBjMCAyOS43LTI0LjEgNTQuMy01My43OSA1NC4zek00NDcuOSA0NDhoLTkyLjY4VjMwMi40YzAtMzQuNy0uNy03OS4yLTQ4LjI5LTc5LjItNDguMjkgMC01NS42OSAzNy43LTU1LjY5IDc2LjdWNDQ4aC05Mi43OFYxNDguOWg4OS4wOHY0MC44aDEuM2MxMi40LTIzLjUgNDIuNjktNDguMyA4Ny44OC00OC4zIDk0IDAgMTExLjI4IDYxLjkgMTExLjI4IDE0Mi4zVjQ0OHoiLz48L3N2Zz4%3D" alt="LinkedIn"></picture></a>
+  <a href="https://github.com/IFFAT12375"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-E6C594?style=for-the-badge&logo=github&logoColor=2B231D"><img src="https://img.shields.io/badge/GitHub-5C4033?style=for-the-badge&logo=github&logoColor=E6C594" alt="GitHub"></picture></a>
+  <a href="https://medium.com/@iffatsattar6"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Medium-E6C594?style=for-the-badge&logo=medium&logoColor=2B231D"><img src="https://img.shields.io/badge/Medium-5C4033?style=for-the-badge&logo=medium&logoColor=E6C594" alt="Medium"></picture></a>
+  <a href="https://www.fiverr.com/users/iffat_sattar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Fiverr-E6C594?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRleHQgeD0iMTIiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iODAwIiBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZmlsbD0iIzJCMjMxRCI%2BZmk8L3RleHQ%2BPC9zdmc%2B"><img src="https://img.shields.io/badge/Fiverr-5C4033?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRleHQgeD0iMTIiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iODAwIiBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZmlsbD0iI0U2QzU5NCI%2BZmk8L3RleHQ%2BPC9zdmc%2B" alt="Fiverr"></picture></a>
+  <a href="mailto:iffatsattar6@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-E6C594?style=for-the-badge&logo=gmail&logoColor=2B231D"><img src="https://img.shields.io/badge/Email-5C4033?style=for-the-badge&logo=gmail&logoColor=E6C594" alt="Email"></picture></a>
 </p>
 
 Full-stack software engineer who turns real business workflows into secure, usable web products. A student at heart: when something new comes along, I take the time to understand how it really works, learn it properly, and practice until it feels natural.
@@ -24,36 +24,36 @@ Full-stack software engineer who turns real business workflows into secure, usab
 ## Toolkit
 
 **Languages**  
-![JavaScript](https://img.shields.io/badge/JavaScript-E7DDCD?style=flat-square&logo=javascript&logoColor=5C4033)
-![TypeScript](https://img.shields.io/badge/TypeScript-E7DDCD?style=flat-square&logo=typescript&logoColor=5C4033)
-![SQL](https://img.shields.io/badge/SQL-E7DDCD?style=flat-square)
-![C++](https://img.shields.io/badge/C%2B%2B-E7DDCD?style=flat-square&logo=cplusplus&logoColor=5C4033)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-342A24?style=flat-square&logo=javascript&logoColor=E6C594"><img src="https://img.shields.io/badge/JavaScript-E7DDCD?style=flat-square&logo=javascript&logoColor=5C4033" alt="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TypeScript-342A24?style=flat-square&logo=typescript&logoColor=E6C594"><img src="https://img.shields.io/badge/TypeScript-E7DDCD?style=flat-square&logo=typescript&logoColor=5C4033" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQL-342A24?style=flat-square"><img src="https://img.shields.io/badge/SQL-E7DDCD?style=flat-square" alt="SQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%2B%2B-342A24?style=flat-square&logo=cplusplus&logoColor=E6C594"><img src="https://img.shields.io/badge/C%2B%2B-E7DDCD?style=flat-square&logo=cplusplus&logoColor=5C4033" alt="C++"></picture>
 
 **Frontend**  
-![React](https://img.shields.io/badge/React-E7DDCD?style=flat-square&logo=react&logoColor=5C4033)
-![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-E7DDCD?style=flat-square&logo=redux&logoColor=5C4033)
-![React Router](https://img.shields.io/badge/React%20Router-E7DDCD?style=flat-square&logo=reactrouter&logoColor=5C4033)
-![Material UI](https://img.shields.io/badge/Material%20UI-E7DDCD?style=flat-square&logo=mui&logoColor=5C4033)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-E7DDCD?style=flat-square&logo=tailwindcss&logoColor=5C4033)
-![Vite](https://img.shields.io/badge/Vite-E7DDCD?style=flat-square&logo=vite&logoColor=5C4033)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/React-342A24?style=flat-square&logo=react&logoColor=E6C594"><img src="https://img.shields.io/badge/React-E7DDCD?style=flat-square&logo=react&logoColor=5C4033" alt="React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Redux%20Toolkit-342A24?style=flat-square&logo=redux&logoColor=E6C594"><img src="https://img.shields.io/badge/Redux%20Toolkit-E7DDCD?style=flat-square&logo=redux&logoColor=5C4033" alt="Redux Toolkit"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/React%20Router-342A24?style=flat-square&logo=reactrouter&logoColor=E6C594"><img src="https://img.shields.io/badge/React%20Router-E7DDCD?style=flat-square&logo=reactrouter&logoColor=5C4033" alt="React Router"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Material%20UI-342A24?style=flat-square&logo=mui&logoColor=E6C594"><img src="https://img.shields.io/badge/Material%20UI-E7DDCD?style=flat-square&logo=mui&logoColor=5C4033" alt="Material UI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Tailwind%20CSS-342A24?style=flat-square&logo=tailwindcss&logoColor=E6C594"><img src="https://img.shields.io/badge/Tailwind%20CSS-E7DDCD?style=flat-square&logo=tailwindcss&logoColor=5C4033" alt="Tailwind CSS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Vite-342A24?style=flat-square&logo=vite&logoColor=E6C594"><img src="https://img.shields.io/badge/Vite-E7DDCD?style=flat-square&logo=vite&logoColor=5C4033" alt="Vite"></picture>
 
 **Backend and data**  
-![Node.js](https://img.shields.io/badge/Node.js-E7DDCD?style=flat-square&logo=nodedotjs&logoColor=5C4033)
-![Express](https://img.shields.io/badge/Express-E7DDCD?style=flat-square&logo=express&logoColor=5C4033)
-![MongoDB](https://img.shields.io/badge/MongoDB-E7DDCD?style=flat-square&logo=mongodb&logoColor=5C4033)
-![Mongoose](https://img.shields.io/badge/Mongoose-E7DDCD?style=flat-square&logo=mongoose&logoColor=5C4033)
-![JWT](https://img.shields.io/badge/JWT-E7DDCD?style=flat-square&logo=jsonwebtokens&logoColor=5C4033)
-![WebSockets](https://img.shields.io/badge/WebSockets-E7DDCD?style=flat-square&logo=socketdotio&logoColor=5C4033)
-![Zod](https://img.shields.io/badge/Zod-E7DDCD?style=flat-square&logo=zod&logoColor=5C4033)
-![Swagger](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-E7DDCD?style=flat-square&logo=swagger&logoColor=5C4033)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Node.js-342A24?style=flat-square&logo=nodedotjs&logoColor=E6C594"><img src="https://img.shields.io/badge/Node.js-E7DDCD?style=flat-square&logo=nodedotjs&logoColor=5C4033" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Express-342A24?style=flat-square&logo=express&logoColor=E6C594"><img src="https://img.shields.io/badge/Express-E7DDCD?style=flat-square&logo=express&logoColor=5C4033" alt="Express"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MongoDB-342A24?style=flat-square&logo=mongodb&logoColor=E6C594"><img src="https://img.shields.io/badge/MongoDB-E7DDCD?style=flat-square&logo=mongodb&logoColor=5C4033" alt="MongoDB"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Mongoose-342A24?style=flat-square&logo=mongoose&logoColor=E6C594"><img src="https://img.shields.io/badge/Mongoose-E7DDCD?style=flat-square&logo=mongoose&logoColor=5C4033" alt="Mongoose"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JWT-342A24?style=flat-square&logo=jsonwebtokens&logoColor=E6C594"><img src="https://img.shields.io/badge/JWT-E7DDCD?style=flat-square&logo=jsonwebtokens&logoColor=5C4033" alt="JWT"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/WebSockets-342A24?style=flat-square&logo=socketdotio&logoColor=E6C594"><img src="https://img.shields.io/badge/WebSockets-E7DDCD?style=flat-square&logo=socketdotio&logoColor=5C4033" alt="WebSockets"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Zod-342A24?style=flat-square&logo=zod&logoColor=E6C594"><img src="https://img.shields.io/badge/Zod-E7DDCD?style=flat-square&logo=zod&logoColor=5C4033" alt="Zod"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-342A24?style=flat-square&logo=swagger&logoColor=E6C594"><img src="https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-E7DDCD?style=flat-square&logo=swagger&logoColor=5C4033" alt="Swagger / OpenAPI"></picture>
 
 **Delivery**  
-![Git](https://img.shields.io/badge/Git-E7DDCD?style=flat-square&logo=git&logoColor=5C4033)
-![Docker](https://img.shields.io/badge/Docker-E7DDCD?style=flat-square&logo=docker&logoColor=5C4033)
-![Nginx](https://img.shields.io/badge/Nginx-E7DDCD?style=flat-square&logo=nginx&logoColor=5C4033)
-![AWS EC2](https://img.shields.io/badge/AWS%20EC2-E7DDCD?style=flat-square)
-![Vercel](https://img.shields.io/badge/Vercel-E7DDCD?style=flat-square&logo=vercel&logoColor=5C4033)
-![Postman](https://img.shields.io/badge/Postman-E7DDCD?style=flat-square&logo=postman&logoColor=5C4033)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-342A24?style=flat-square&logo=git&logoColor=E6C594"><img src="https://img.shields.io/badge/Git-E7DDCD?style=flat-square&logo=git&logoColor=5C4033" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Docker-342A24?style=flat-square&logo=docker&logoColor=E6C594"><img src="https://img.shields.io/badge/Docker-E7DDCD?style=flat-square&logo=docker&logoColor=5C4033" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Nginx-342A24?style=flat-square&logo=nginx&logoColor=E6C594"><img src="https://img.shields.io/badge/Nginx-E7DDCD?style=flat-square&logo=nginx&logoColor=5C4033" alt="Nginx"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/AWS%20EC2-342A24?style=flat-square"><img src="https://img.shields.io/badge/AWS%20EC2-E7DDCD?style=flat-square" alt="AWS EC2"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Vercel-342A24?style=flat-square&logo=vercel&logoColor=E6C594"><img src="https://img.shields.io/badge/Vercel-E7DDCD?style=flat-square&logo=vercel&logoColor=5C4033" alt="Vercel"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Postman-342A24?style=flat-square&logo=postman&logoColor=E6C594"><img src="https://img.shields.io/badge/Postman-E7DDCD?style=flat-square&logo=postman&logoColor=5C4033" alt="Postman"></picture>
 
 ## Selected work
 
