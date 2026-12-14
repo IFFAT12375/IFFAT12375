@@ -1,101 +1,97 @@
-<h1 align="center">Hi, I'm Iffat Sattar 👋</h1>
-
-<h3 align="center">MERN Stack Developer · Lahore, Pakistan</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=620&lines=Full-stack+MERN+developer;I+build+secure+REST+APIs+and+clean+UIs;React+%C2%B7+Node.js+%C2%B7+Express+%C2%B7+MongoDB;Open+to+new+opportunities" alt="Typing animation" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Iffat Sattar, Product-Minded Software Engineer" width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://linkedin.com/in/iffat-sattar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:iffatsattar6@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://iffatsattar-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=IFFAT12375&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <a href="https://iffatsattar-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-5C4033?style=for-the-badge&logo=vercel&logoColor=E6C594" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/iffat-sattar/"><img src="https://img.shields.io/badge/LinkedIn-5C4033?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDggNTEyIj48cGF0aCBmaWxsPSIjRTZDNTk0IiBkPSJNMTAwLjI4IDQ0OEg3LjRWMTQ4LjloOTIuODh6TTUzLjc5IDEwOC4xQzI0LjA5IDEwOC4xIDAgODMuNSAwIDUzLjhhNTMuNzkgNTMuNzkgMCAwIDEgMTA3LjU4IDBjMCAyOS43LTI0LjEgNTQuMy01My43OSA1NC4zek00NDcuOSA0NDhoLTkyLjY4VjMwMi40YzAtMzQuNy0uNy03OS4yLTQ4LjI5LTc5LjItNDguMjkgMC01NS42OSAzNy43LTU1LjY5IDc2LjdWNDQ4aC05Mi43OFYxNDguOWg4OS4wOHY0MC44aDEuM2MxMi40LTIzLjUgNDIuNjktNDguMyA4Ny44OC00OC4zIDk0IDAgMTExLjI4IDYxLjkgMTExLjI4IDE0Mi4zVjQ0OHoiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
+  <a href="https://github.com/IFFAT12375"><img src="https://img.shields.io/badge/GitHub-5C4033?style=for-the-badge&logo=github&logoColor=E6C594" alt="GitHub"></a>
+  <a href="https://medium.com/@iffatsattar6"><img src="https://img.shields.io/badge/Medium-5C4033?style=for-the-badge&logo=medium&logoColor=E6C594" alt="Medium"></a>
+  <a href="https://www.fiverr.com/users/iffat_sattar"><img src="https://img.shields.io/badge/Fiverr-5C4033?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRleHQgeD0iMTIiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iODAwIiBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZmlsbD0iI0U2QzU5NCI%2BZmk8L3RleHQ%2BPC9zdmc%2B" alt="Fiverr"></a>
+  <a href="mailto:iffatsattar6@gmail.com"><img src="https://img.shields.io/badge/Email-5C4033?style=for-the-badge&logo=gmail&logoColor=E6C594" alt="Email"></a>
 </p>
 
+Full-stack software engineer who turns real business workflows into secure, usable web products. A student at heart: when something new comes along, I take the time to understand how it really works, learn it properly, and practice until it feels natural.
+
+## What I build
+
+- **Business platforms:** CRMs, sales pipelines, point-of-sale and admin dashboards
+- **Marketplaces:** search, maps, listings, inquiries and moderation
+- **Secure systems:** authentication, sessions, role-based access and audit trails
+- **AI integrations:** adding assistants like Chatbase and Groq to existing products
+
+## Toolkit
+
+**Languages**  
+![JavaScript](https://img.shields.io/badge/JavaScript-E7DDCD?style=flat-square&logo=javascript&logoColor=5C4033)
+![TypeScript](https://img.shields.io/badge/TypeScript-E7DDCD?style=flat-square&logo=typescript&logoColor=5C4033)
+![SQL](https://img.shields.io/badge/SQL-E7DDCD?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-E7DDCD?style=flat-square&logo=cplusplus&logoColor=5C4033)
+
+**Frontend**  
+![React](https://img.shields.io/badge/React-E7DDCD?style=flat-square&logo=react&logoColor=5C4033)
+![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-E7DDCD?style=flat-square&logo=redux&logoColor=5C4033)
+![React Router](https://img.shields.io/badge/React%20Router-E7DDCD?style=flat-square&logo=reactrouter&logoColor=5C4033)
+![Material UI](https://img.shields.io/badge/Material%20UI-E7DDCD?style=flat-square&logo=mui&logoColor=5C4033)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-E7DDCD?style=flat-square&logo=tailwindcss&logoColor=5C4033)
+![Vite](https://img.shields.io/badge/Vite-E7DDCD?style=flat-square&logo=vite&logoColor=5C4033)
+
+**Backend and data**  
+![Node.js](https://img.shields.io/badge/Node.js-E7DDCD?style=flat-square&logo=nodedotjs&logoColor=5C4033)
+![Express](https://img.shields.io/badge/Express-E7DDCD?style=flat-square&logo=express&logoColor=5C4033)
+![MongoDB](https://img.shields.io/badge/MongoDB-E7DDCD?style=flat-square&logo=mongodb&logoColor=5C4033)
+![Mongoose](https://img.shields.io/badge/Mongoose-E7DDCD?style=flat-square&logo=mongoose&logoColor=5C4033)
+![JWT](https://img.shields.io/badge/JWT-E7DDCD?style=flat-square&logo=jsonwebtokens&logoColor=5C4033)
+![WebSockets](https://img.shields.io/badge/WebSockets-E7DDCD?style=flat-square&logo=socketdotio&logoColor=5C4033)
+![Zod](https://img.shields.io/badge/Zod-E7DDCD?style=flat-square&logo=zod&logoColor=5C4033)
+![Swagger](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-E7DDCD?style=flat-square&logo=swagger&logoColor=5C4033)
+
+**Delivery**  
+![Git](https://img.shields.io/badge/Git-E7DDCD?style=flat-square&logo=git&logoColor=5C4033)
+![Docker](https://img.shields.io/badge/Docker-E7DDCD?style=flat-square&logo=docker&logoColor=5C4033)
+![Nginx](https://img.shields.io/badge/Nginx-E7DDCD?style=flat-square&logo=nginx&logoColor=5C4033)
+![AWS EC2](https://img.shields.io/badge/AWS%20EC2-E7DDCD?style=flat-square)
+![Vercel](https://img.shields.io/badge/Vercel-E7DDCD?style=flat-square&logo=vercel&logoColor=5C4033)
+![Postman](https://img.shields.io/badge/Postman-E7DDCD?style=flat-square&logo=postman&logoColor=5C4033)
+
+## Selected work
+
+### [PropertyHub](https://github.com/IFFAT12375/propertyhub) · Real estate marketplace · [Live demo](https://propertyhub-blush.vercel.app/)
+
+**Problem:** people searching for property in Lahore compare scattered listings with no way to tell whether a listing is genuine, still available, or near a school, hospital or bus route.
+
+**What I built:** a moderated MERN marketplace where every seller and listing is approved before going live.
+- Map search on OpenStreetMap with nearby schools, hospitals, markets, transport and parks within 2 km of each listing.
+- An integrated Groq-powered assistant (text or voice, English or Urdu) that answers buying and renting questions and only suggests real listings from the database.
+- Personalised 0–100 match scores with the reasons shown, plus alerts for new matches and price drops.
+- Email verification, password reset, rotating HttpOnly refresh sessions, Zod validation and rate limiting, covered by 100 automated API tests.
+
+`React` `Redux Toolkit` `RTK Query` `Express` `MongoDB` `Leaflet` `Groq` `Zod` `Vercel`
+
+### Enterprise Sales CRM · [Frontend](https://github.com/IFFAT12375/enterprise-crm-frontend) · [Backend](https://github.com/IFFAT12375/enterprise-crm-backend)
+
+**Problem:** sales teams track contacts, opportunities, proposals and tenders across many people, and each role needs to see and do different things.
+
+**What I built:** a CRM covering the whole sales lifecycle, with permission-driven access for four roles.
+- A REST API with 10 modules: contacts, opportunities, interactions, proposals, tender requirements, comments, audit logs, analytics, users and authentication.
+- Role-specific dashboards, a multi-step opportunity workflow, pipeline KPIs, and Excel and PDF exports.
+- JWT access and refresh tokens with automatic renewal, Joi validation, and a full audit trail.
+- Every endpoint documented in Swagger/OpenAPI, with a Postman collection.
+
+`React` `Material UI` `Tailwind CSS` `Chart.js` `Express` `MongoDB` `JWT` `Joi` `Swagger`
+
+### [User Management System](https://github.com/IFFAT12375/user-management-system) · Authentication and admin platform
+
+**Problem:** any application that holds account data needs reliable sign-in, session restoration and clear limits on who can change what.
+
+**What I built:** a TypeScript MERN application with secure sessions and server-enforced roles.
+- Short-lived access tokens with HttpOnly refresh cookies to restore sessions safely.
+- Admin-only create, update and delete, enforced on the server; public sign-up always creates a regular user.
+- Request validation, consistent API responses, a paginated admin table, and Swagger documentation.
+
+`TypeScript` `React` `Express` `MongoDB` `JWT` `Express Validator` `Swagger`
+
 ---
 
-## 🚀 About Me
-
-MERN Stack Developer with **1 year of professional experience** building full-stack web applications and enterprise CRM systems with **React, Node.js, Express, and MongoDB**.
-
-I focus on **secure authentication**, **role-based access control (RBAC)**, **REST APIs**, reusable React components, and responsive interfaces. I'm currently going deeper into **TypeScript, SQL, system design, and cloud deployment**, and I'm open to new opportunities.
-
----
-
-## 🛠️ Skills & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,redux,nodejs,express,mongodb,mysql,tailwind,materialui,html,css,git,github,docker,nginx,aws,postman,vercel,vscode" alt="Skills" />
-</p>
-
-| Area | Technologies |
-|------|--------------|
-| **Languages** | JavaScript (ES6+), TypeScript, SQL, C++ |
-| **Frontend** | React.js, Redux Toolkit, React Router, Tailwind CSS, Material UI, HTML5, CSS3 |
-| **Backend** | Node.js, Express.js, REST APIs, JWT Authentication, WebSockets, Streams |
-| **Databases** | MongoDB, Mongoose, MySQL, Data Modeling |
-| **Architecture** | RBAC, Service-Layer Architecture, System Design, API Validation |
-| **DevOps & Tools** | Git, GitHub, Docker, Nginx, AWS EC2, Vercel, Render, Postman, Swagger/OpenAPI |
-
----
-
-## 📂 Featured Projects
-
-### 🏠 PropertyHub · Real Estate Marketplace
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=flat-square&logo=vercel&logoColor=white)](https://propertyhub-blush.vercel.app/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/IFFAT12375/propertyhub)
-
-*MongoDB · Express · React · Node.js · Redux Toolkit · RTK Query · Zod · Nodemailer · Leaflet · OpenStreetMap · Groq AI . Vercel*
-
-- **Built** a Lahore-focused marketplace with **map search, filters, favorites, and inquiries**, showing schools, hospitals, markets, and transport **within 2 km** of each listing.
-- **Integrated** an **AI property assistant** that answers in **English or Urdu**, by text or voice, and suggests only real listings from the database.
-- **Implemented** **0–100 personalised match scores**, **price-drop and new-listing alerts**, and a **seller approval and admin review workflow** using **role-based access control**.
-- **Secured** APIs with **JWT and rotating HttpOnly refresh cookies, email verification, Zod validation, and rate limiting**, covered by **100 automated backend tests**.
-
-### 📈 Enterprise Sales CRM · Full-Stack CRM
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/IFFAT12375/enterprise-crm-frontend)
-
-*MongoDB · Express 5 · React 19 · Node.js · JWT · Joi · Material UI · Tailwind CSS · Chart.js · Swagger/OpenAPI*
-
-- **Built a REST API with 10 modules** covering contacts, opportunities, interactions, proposals, tender requirements, audit logs, and analytics.
-- **Secured** the API with **JWT access and refresh tokens, bcryptjs, and role-based permissions**, with request validation through **Joi** and **express-validator**.
-- **Developed 4 role-based dashboards** and a **6-tab sales module** in **React 19** with automatic token renewal.
-- **Delivered** KPI dashboards, **Excel and PDF exports**, and **Swagger/OpenAPI** documentation for all endpoints.
-
-### 🔐 User Management System · Authentication & Admin Platform
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/IFFAT12375/user-management-system)
-
-*MongoDB · Express · React · Node.js · JWT · bcrypt · Express Validator · Swagger/OpenAPI · Vite*
-
-- **Built 10 REST API endpoints** covering authentication and complete user CRUD.
-- **Secured** sessions with **JWT access tokens, HttpOnly refresh cookies, and bcrypt hashing**, enforcing **User and Admin roles** on the server.
-- **Added request validation** with **Express Validator** and middleware on registration, login, and user routes.
-- **Documented** every endpoint with **OpenAPI 3.0 and Swagger UI**.
-
-### More projects
-- **ServiceConnect:** MERN service marketplace connecting providers and customers, with admin controls and JWT + bcrypt authentication.
-- **Product Listing Website:** MERN CRUD platform for managing product inventory with a responsive React UI.
-
----
-
-## 🌱 Currently Learning
-
-**Dev Weekends Fellowship:** mentorship-based program with weekly accountability. Focus areas: **TypeScript, SQL, system design, data modeling, WebSockets, Streams, AWS EC2, Docker, and Nginx**.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IFFAT12375&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=IFFAT12375&theme=radical&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm open to **full-stack and MERN developer opportunities**. Reach me on [LinkedIn](https://linkedin.com/in/iffat-sattar) or [email](mailto:iffatsattar6@gmail.com).
+<p align="center"><em>Open to conversations about building useful products. Reach me on <a href="https://www.linkedin.com/in/iffat-sattar/">LinkedIn</a> or by <a href="mailto:iffatsattar6@gmail.com">email</a>.</em></p>

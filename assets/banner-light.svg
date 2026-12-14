@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Iffat Sattar, Product-Minded Software Engineer">
+  <defs>
+    <radialGradient id="glow" cx="85%" cy="10%" r="60%">
+      <stop offset="0%" stop-color="#E6C594" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E6C594" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="#F7F0E6"/>
+  <rect width="1200" height="300" rx="28" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="28" fill="none" stroke="#E7DDCD"/>
+  <rect x="64" y="62" width="420" height="34" rx="17" fill="#E7DDCD"/>
+  <circle cx="86" cy="79" r="5" fill="#5C4033"/>
+  <text x="102" y="84" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2.4" fill="#5C4033">PRODUCT-MINDED SOFTWARE ENGINEER</text>
+  <text x="62" y="178" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" fill="#2B231D">Iffat Sattar</text>
+  <text x="64" y="232" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" fill="#5C4033">Curious by nature, deliberate in practice.</text>
+  <text x="1136" y="232" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="16" fill="#6B5A4E">Full-stack · MERN · TypeScript · Lahore, Pakistan</text>
+</svg>
